@@ -10,12 +10,12 @@ The system supports full CRUD operations (Create, Read, Update, Delete) and foll
 
 ## ⚙️ Features
 
-- ➕ Register new students  
-- 📋 View all students  
-- 🔍 Search students by ID or name  
-- ✏️ Update student information  
-- ❌ Delete students  
-- 💾 (Optional) Save and load data using JSON  
+-  Register new students  
+-  View all students  
+-  Search students by ID or name  
+-  Update student information  
+-  Delete students  
+-  (Optional) Save and load data using JSON  
 
 ---
 
